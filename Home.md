@@ -12,8 +12,15 @@ Hi Roberto!
 * Press **Import** button
 * A popup will appear
 * Paste the comma-separated table text in the box on the left and click **Parse**
-* At this point you will have the option to either **Import** or **Cancel** 
+* At this point you will have the option to either **Import** or **Cancel**   
 
+## Appending values at the end of a preexisting table
+This option comes in handy if there are multiple rows of values to add
+* Press **Import** button
+* A popup will appear
+* Paste the rows to append **in a new line after the preexisting table text**, as comma-separated table text in the box on the left and click **Parse**
+* At this point you will have the option to either **Import** or **Cancel** 
+  
 ## Naming convention for 'split tables'​
 **tablename_brainspellA**, **tablename_brainspellB**, **tablename_brainspellC** etc
 
