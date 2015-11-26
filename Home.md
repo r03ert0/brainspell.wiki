@@ -6,8 +6,8 @@ Hi Roberto!
 ## Creating a new empty table
 * Add an empty row to the end of an existing table
 * Select the empty row
-* **Split** it to create a new empty table
-  ​
+* **Split** it to create a new empty table  
+
 ## Naming convention for 'split tables'​
 **tablename_brainspellA**, **tablename_brainspellB**, **tablename_brainspellC** etc
 
